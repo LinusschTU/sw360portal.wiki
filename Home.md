@@ -62,4 +62,5 @@ He can use the general Search he can find that under Search in the navigation ba
 For Components, Projects and Licences the User has the alternative to search in the specific searches for components, projects and licences. Their he can use the quickfilter were the search result immediately changes with the input of the user. The quickfilter search just for the components that are already loaded. The user can choose for components under loading how much components he wants to load when he loads the site. If the user wants to use the quickfilter it makes sense to use the option to load all. 
 
 But the quickfilter is not the only option to search he can use the advanced search. In the advanced search the User can search for different attributes of the component and project. For that the loaded components do not matter. 
- 
+ ![](https://github.com/linusschtu/sw360portal/wiki/images/sw360_specific_search.png)
+img[src*='#right']{ float: right; }
