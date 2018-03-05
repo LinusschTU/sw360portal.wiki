@@ -8,6 +8,8 @@ Therefore, for a new component the user needs to create a component entry first,
 
 The intended roles for this can be a developer that would like to start caring for an OSS component or release. In addition a project owner / project owner can care for the components and releases part of the product or process.
 
+If you have created an Release and you know that the release has dependencies which need to get cleared as well. You can add them under Linked Release, so that everyone who wants to use this release does not need to search for the cleared dependencies in sw360.
+
 ![worklfow-adding-component-and-release-to-a-project](https://github.com/sw360/sw360portal/wiki/images-workflow/worklfow-adding-component-and-release-to-a-project.png)
 
 ### Create a Project
@@ -52,3 +54,12 @@ If the user who wishes to change a document and is not one of these, the moderat
 The moderator can review, approve or decline the request. Then, the requesting user can delete the request. The moderator request workflow is shown below.
 
 ![workflow-moderation](https://github.com/sw360/sw360portal/wiki/images-workflow/workflow-moderation.png)
+
+### Search
+The User has different possibilities to search in sw360. 
+He can use the general Search he can find that under Search in the navigation bar. There he can choose for what elements he want to search. The User can use '*' as a multiple character Wildcard or he can use if he want a single character value '?'. If the User wants to search for a user or a vendor he needs to use the general Search.
+
+For Components, Projects and Licences the User has the alternative to search in the specific searches for components, projects and licences. Their he can use the quickfilter were the search result immediately changes with the input of the user. The quickfilter search just for the components that are already loaded. The user can choose for components under loading how much components he wants to load when he loads the site. If the user wants to use the quickfilter it makes sense to use the option to load all. 
+
+But the quickfilter is not the only option to search he can use the advanced search. In the advanced search the User can search for different attributes of the component and project. For that the loaded components do not matter. 
+ 
