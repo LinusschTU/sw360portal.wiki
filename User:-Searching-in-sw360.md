@@ -3,11 +3,11 @@ The User has different options to search in sw360.
 
 ### General Search 
 
-He can use the general Search he can find that under Search at the navigation bar. There he can choose, for what elements (Projects, Components, Releases, Licences, Users, Vendors) he wants to search. For components, projects and licences he can use the search on their specific pages.
+He can use the general Search he can find that under Search at the navigation bar. There he can choose, for what elements (Projects, Components, Releases, Licences, Users, Vendors) he wants to search. For components, projects and licences he can also use the search on their specific pages.
 
 ### Wildcards 
 
-The user can search with wildcards for a single character he can use '?' and for multiple character wildcard, he can use '*'. The Wildcard can stand in the middle of characters or at the end, but not at the beginning.
+The user can search with wildcards. For a single character he can use '?' and for multiple character wildcard he can use '*'. The Wildcard can stand in the middle of characters or at the end, but not at the beginning.
 
 ### Quickfilter
 
@@ -20,5 +20,5 @@ The user has for components and projects the option to use the advanced search. 
 
 ### Export Spreadsheet
 
-With the Export Spreadsheet button on the bottom of the site, users can export the search result as a xlsx file. He can choose between only components or components with the release.
+With the Export Spreadsheet button at the bottom of the site, users can export the search result as a xlsx file. He can choose between only components or components with the release.
  
