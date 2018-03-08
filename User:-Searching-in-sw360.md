@@ -11,7 +11,7 @@ The user can search with wildcards. For a single character he can use '?' and fo
 
 ### Quickfilter
 
-The Quickfilter let the user see the result immediately when he starts typing. Therefore the Data has to be loaded beforehand. In the case of components, the user can choose under loading how much components sw360 should load. He can choose between the 200 newest up to all. If the user did not use the quickfilter, it makes sense to set the loading option on 200 newest, so he does not unnecessarily slow down the site. Note that you cannot use wildcards for the quick search. 
+The Quickfilter let the user see the search result immediately when he starts typing. Therefore the Data has to be loaded beforehand. In the case of components, the user can choose under loading how much components sw360 should load. He can choose between the 200 newest up to all. If the user did not use the quickfilter, it makes sense to set the loading option on 200 newest, so he does not unnecessarily slow down the site. Note that you cannot use wildcards for the quick search. 
 
 
 ### Advanced Search 
