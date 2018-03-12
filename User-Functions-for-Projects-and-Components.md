@@ -1,6 +1,6 @@
 ## Projects
 
-The User has many function for projects in sw360.
+The User has many functions for projects in sw360. A few of them get explained it the following paragraphs.
 
 ### Generate Licenses Info 
 
@@ -16,10 +16,18 @@ The User has the option to export the information from 'Linked Releases and Proj
 
 ### Vulnerabilities
 
-If the Security Vulnerability Monitoring is activated the User can find under Vulnerabilities in a project the existing vulnerabilities for the release that are used in the project. The User can rate these vulnerabilities with the ratings: 'Not Checked', 'Irrelevant', 'Resolved' and 'Applicable'
+If the Security Vulnerability Monitoring is activated the User can find under Vulnerabilities in a project the existing vulnerabilities for the release that are used in the project. The User can rate these vulnerabilities with the ratings: 'Not Checked', 'Irrelevant', 'Resolved' and 'Applicable'.
 
 ## Components and Releases 
 
 ### Merge of Components
 
-The Admin of sw360 has the ability to 
+The Admin of sw360 has the ability to Merge a Component. Therefore he goes on a component and find at the upper left corner a button with the label merge. If the Admin click on this he get redirected to merge view. First he needs to choose a second source. Then he needs to Merge the Data here he can decide with data should be use for the future. At the end he can check the merge and confirm it. 
+
+### Linked Releases 
+
+The user can add dependencies for a release under Linked Releases in the release view. Therefore he click on edit in the upper left-hand corner and choose at the navigation bar 'Linked Releases'. Users who want to use the same Release do not need to search for the dependencies as their are already linked to the release.
+
+
+
+
